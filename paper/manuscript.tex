@@ -1,0 +1,113 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,url}
+\urlstyle{rm}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\title{Exact state complexity of reversal for binary prefix-free languages}
+\author{dhhjejjd}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+In 2016 Jir\'asek and coauthors gave binary prefix-free witnesses for reversal and conjectured that their state counts are maximal for every $n\ge12$. We prove the matching upper bound for all such languages. Writing $k=n-2$, the maximum is $2^k-7$ if $3\nmid k$ and $2^k-15$ otherwise. We identify the reason for this dependence on three: every extremizer has a permutation letter with a long cycle and a disjoint three-cycle, and its unreachable core subsets are precisely the supersets of the long cycle. We also determine all attainable values within sixteen states of the general bound $1+2^k$ for $n\ge19$. The supplementary Lean proof covers both the universal bound and its attainment.
+\end{abstract}
+\noindent\textbf{Keywords.} State complexity, prefix-free language, reversal, deterministic finite automaton, formal proof.
+
+\section{The extremal question}
+Write $\kappa(L)$ for the number of states of the minimal complete deterministic finite automaton of $L$, and $L^R=\{w^R:w\in L\}$. A language is prefix-free if $u,uv\in L$ implies $v=\varepsilon$. Throughout, the alphabet has two letters. Let $F_2(n)$ be the maximum of $\kappa(L^R)$ under these conditions and $\kappa(L)=n$. 
+
+For unrestricted binary regular languages the entire subset space of size $2^n$ can occur under reversal, as illustrated by the witnesses of Jir\'askov\'a and \v{S}ebej~\cite{JS}. Prefix-freeness changes this count. All accepting words have the same residual, and all their proper extensions have the empty residual. Only $n-2$ states remain available to form subsets. The resulting bound $1+2^{n-2}$ is sharp over three letters~\cite{J}. How much is lost when the alphabet has only two?
+
+Jir\'asek and coauthors studied binary prefix-free reversal at DCFS 2014~\cite{DCFS}. Their 2016 journal article~\cite{J} gave the two lower bounds in Theorem~\ref{main}, reported experimental evidence, and conjectured tightness for $n\ge12$. A witness proves that some transition table attains a given count. The missing direction requires a restriction obeyed by \emph{every} binary transition table of that size. We obtain such a restriction by following a pair of states merged by one letter around the cycles of the other. At equality it identifies every unreachable subset. The same argument also excludes intermediate sizes below the maximum (Theorem~\ref{spectrum}).
+\begin{theorem}\label{main}
+For $n\ge12$, with $k=n-2$,
+\[
+F_2(n)=
+\begin{cases}2^k-7&3\nmid k,\\2^k-15&3\mid k.\end{cases}
+\]
+At equality, one letter permutes the $k$ states other than the accepting state and the dead state. Its cycles have lengths $(k-3,3)$ in the first case and $(k-4,3,1)$ in the second. The unreachable subsets of these $k$ states are exactly those containing every state of the long cycle.
+\end{theorem}
+For example, the maxima at $n=12,13,14$ are $1017,2041,4081$. In the third case the core has twelve states. The four states off the long cycle yield sixteen supersets, accounting for the full deficit.
+
+\section{Counting missing subsets}
+The residual of $L$ after $u$ is $\{v:uv\in L\}$. In the parameter range of the theorem an accepting word exists. Its residual is $\{\varepsilon\}$ by prefix-freeness, and extending it by one letter gives the empty residual. Thus the minimal automaton has a unique accepting state $f$ and a dead state. Denote the remaining states by $Q$. Reverse determinization starts at $\{f\}$; after the first letter every reachable subset lies in $Q$. All these subsets and the initial singleton are distinguishable: choose a state in the symmetric difference, reach it in the original automaton by $w$, and read $w^R$ in the subset automaton. If $M$ counts missing subsets of $Q$, then
+\begin{equation}\label{count}
+\kappa(L^R)=1+2^k-M.
+\end{equation}
+The argument also distinguishes the empty subset wherever it occurs.
+
+Call a state of $Q$ an \emph{exit} for a letter if that letter takes it outside $Q$. On a core subset an inverse letter copies bits from core targets and writes zero at exits. If a letter fails to permute $Q$, it has an exit or it merges two states. Its image on subsets therefore satisfies a zero-coordinate or an equal-coordinate equation. Two such hyperplanes in $\mathbb F_2^k$ cover at most $3\cdot2^{k-2}$ points (distinct hyperplanes meet in codimension two). The first-letter images of $\{f\}$ add at most two subsets. If neither letter permutes $Q$, then $M\ge2^{k-2}-2>16$ for $k\ge10$. If both do, $f$ is inaccessible. We henceforth assume $M\le16$ and write $p$ for the unique permutation letter and $b$ for the other.
+
+Let $E$ consist of the states that $b$ takes to $f$, and write $P_b(S)=\{q\in Q:\delta(q,b)\in S\}$. Decomposing a word at its last $b$ shows that a reachable core target is empty, a rotation $p^jE$, or a rotation $p^jP_b(S)$. Inverses of $p$ give the same cyclic group. Suppose $b$ has two exits. A rotated preimage missing exactly two points must omit a rotation of this exit pair. The pair has at most $\lfloor k^2/4\rfloor$ images: in one cycle its orbit has size at most $k$, and in two cycles the product of their lengths bounds the orbit. If $|E|\ne k-2$, at least $\binom{k}{2}-\lfloor k^2/4\rfloor>16$ targets are missing. If $|E|=k-2$, preimages have size at most two and all triples are missing. Thus $b$ has exactly one exit $h$, necessarily to $f$. If its other transitions were injective, inverse images could never grow beyond the singleton seed $E=\{h\}$. Hence $b$ merges two non-exits $u,v$.
+
+Let $C$ be the cycle of $h$ under $p$, put $\ell=|C|$ and $r=k-\ell$. If $p$ fixed $h$, only the singleton seed could reach a subset containing $h$, leaving more than sixteen missing. Thus $\ell\ge2$. A singleton cannot contain $C$, and a rotated preimage omits $p^jh$. Hence
+\begin{equation}\label{outside} M\ge 2^r. \end{equation}
+One observation drives the rest of the proof. For a target with at least two ones to be reachable, some \emph{single} rotation $j$ must meet both requirements
+\[
+T(p^jh)=0,\qquad T(p^ju)=T(p^jv).
+\]
+Here $T(x)$ denotes membership of $x$ in the target. Choosing the two rotations independently would lose the restriction that produces the modulus three.
+
+\section{Two merged coordinates on a cycle}
+Identify $C$ with $\mathbb Z/\ell$ using $h$ as origin. When $u,v\in C$ their offsets $s,t$ are distinct and nonzero. A set $D$ of zero coordinates is useful if
+\[
+ i\in D\quad\Longrightarrow\quad
+ |\{i+s,i+t\}\cap D|=1.
+\]
+Use $D$ for the zeros on $C$ and choose the $r$ outside bits freely. At every eligible exit position the merged bits disagree. Nor can these targets be seeds: each point of $D$ sends one arc into $C\setminus D$, and each point there receives at most two. Hence $|C\setminus D|\ge\lceil\ell/3\rceil$. For $\ell\ge4$ this gives two ones. Consequently $N$ distinct zero patterns exclude $2^r N$ targets.
+
+\begin{lemma}
+If $\ell\ge16$, every choice of distinct nonzero steps admits at least seventeen such patterns, including the empty pattern.
+\end{lemma}
+\begin{proof}
+For $\ell\ge253$, put $d=t-s\bmod\ell$, represented in $[1,\ell-1]$. Delete the fifteen residues $0,e,\ldots,14e$, taking $e=1$ when $15\le d\le\ell-15$, and $e=17$ otherwise. No two deleted points differ by $d$. For $e=1$ this follows from their span; for $e=17$ their nonzero differences have magnitude between $17$ and $238$, and their circular distance is at least $15$. Every remaining point has an undeleted successor. Following successors gives a directed cycle. A shortest such cycle has exactly one internal successor per vertex, since a second one would close a shorter cycle. Its vertex set is a nonempty pattern $D$.
+
+If two of the first sixteen translates coincide, $D$ is periodic with period $j$ for some $1\le j\le15$. Lift its indicator to the integers. The deleted points cover all residues modulo $j$, since $e$ is coprime to $j$. Periodicity would make the indicator identically zero. Thus these sixteen translates are distinct, and the empty pattern gives the seventeenth.
+
+For $16\le\ell\le252$ the supplementary proof gives finite certificates. A unit multiplier and its inverse may carry the difference into the interval $[15,\ell-15]$, where the consecutive deletion argument applies. Otherwise the step pair is carried by a unit and possibly a swap to an explicit representative. For each of 552 representatives the certificate supplies seventeen distinct masks. The predicate \textnormal{CycleTransfer.Checked} checks the inverse, coverage of every difference and starting step, distinctness of masks and the successor condition. The theorem \textnormal{checked\_enough} pulls the patterns back through the bijection. The kernel checks the closed certificates for each length. This is an existence proof for a bounded arithmetic lemma, with no enumeration of automata.
+\end{proof}
+
+\section{Completing the count}
+Set $K=8$ if $3\nmid k$ and $K=16$ otherwise. The published witnesses give $M=K$, so it suffices to classify machines with $M\le K$. Equation~\eqref{outside} gives $r\le3$ or $r\le4$, respectively. Hence $\ell\ge7$ in the first case and $\ell\ge8$ in the second ($3\mid k$ implies $k\ge12$). Consider the positions of the merged pair.
+
+\paragraph{Both points on $C$.} At lengths $10$ through $15$ the supplement's explicit masks give seventeen patterns per step pair, and at lengths $7$ through $9$ they give eight. At these latter lengths $r\ge1$ if $K=8$ and $r\ge3$ if $K=16$. Thus $2^rN>K$ in all cases, using the lemma above at lengths at least sixteen.
+
+\paragraph{One point on $C$.} Let $s\ne0$ be the offset of the inside point from $h$. Set all outside bits to zero. On $C$ choose exactly two zeros whose difference is neither $s$ nor $-s$. At either eligible exit the inside merged bit is one, while the outside one is zero. At most $\ell$ unordered pairs are forbidden, giving at least $\ell(\ell-3)/2$ missing targets. This exceeds eight for $\ell\ge7$ and sixteen for $\ell\ge8$.
+
+\paragraph{Neither point on $C$.} Draw an edge between $p^ju$ and $p^jv$ for each rotation $j$. If this graph is bipartite, use a proper two-colouring for the outside bits, and fix two ones on $C$. The remaining $\ell-2$ bits on $C$ are free, and every choice is missing. Hence the graph cannot be bipartite. Points in different cycles can be coloured by their cycle, so $u,v$ belong to the same cycle. For a cycle of size $d\le r\le4$, the edge components are cycles of length $d/\gcd(d,e)$, or single edges when that quotient is two; $e$ is the separation of the merged points. A non-bipartite component therefore forces $d=3$.
+
+If $3\mid\ell$, fix exactly one of the three outside cycle bits at one. In two of the three phases the merged bits then disagree. Permit zeros on $C$ only in those two residue classes and set the other bits on $C$ to one. Every possible exit now has disagreeing merged bits. Since $\ell\ge9$, none of the resulting $2^{2\ell/3}>16$ targets is a seed. This contradiction proves $3\nmid\ell$.
+
+Thus $r\ge3$. For $3\nmid k$ the budget forces $r=3$. For $3\mid k$ the choice $r=3$ would give $3\mid\ell$, so $r=4$. In both cases $2^r=K$. The supersets of $C$ already account for every missing subset, and with four outside points the point off the three-cycle must be fixed. Equation~\eqref{count} and the lower bounds of~\cite{J} finish the proof of Theorem~\ref{main}.
+
+\begin{theorem}\label{spectrum}
+For $n\ge19$ and $0\le M\le16$, the value $1+2^{n-2}-M$ is attained if and only if
+\[
+(M=8\;\land\;n\not\equiv2\bmod3)
+\quad\lor\quad
+(M=16\;\land\;n\not\equiv0\bmod3).
+\]
+\end{theorem}
+Indeed $r\le4$ by~\eqref{outside}, so $\ell\ge13$. The same three cases exclude every merge involving $C$, force a three-cycle outside it and give $3\nmid\ell$. It remains to explain why even a single further missing target would exceed the budget.
+
+If every point of $C$ is in the core image of $b$, a target with just one zero on $C$ and ones elsewhere needs a preimage containing all of $C$: the unique zero must align with the exit and every copied bit must be one. Its $\ell$ rotations are additional missing targets. Otherwise let $v\in C$ be a bit never read by $b$. Take an additional missing target. If it has a rotated-preimage representation, toggling $v$ gives two missing predecessors differing at just one long-cycle position. One of the long-cycle patterns has $\ell$ distinct translates. To see this, write $Y=X\cup\{v\}$ with $v\notin X$. If nonzero shifts $s,t$ preserved $X,Y$ respectively, then $v+s\notin Y$ and $v+t\in X$. Hence $v+s+t$ would be both outside $Y$ and inside $X$. The pattern with full orbit is nonconstant, so these $\ell$ translates are additional.
+
+If the target has no rotated-preimage representation, keep just one of its zeros on $C$, turning the others to ones. This eliminates candidate exits. It preserves all equal-bit requirements at merged pairs, since these pairs are entirely outside $C$. For a fixed exit alignment these requirements suffice for a preimage: prescribe one bit per occupied image point. Thus the new target still has no representation; its $\ell$ rotations each have a unique zero on $C$ and at least two ones. In every case $M\ge2^r+\ell>16$, as $r\ge3$ and $\ell\ge13$. This proves $M=2^r$. Substituting $r=3,4$ into $3\nmid(k-r)$ yields the two congruence conditions.
+
+For sufficiency, the witness uses a long cycle, a three-cycle and, when $r=4$, a fixed point. The permutation letter advances both cycles by one. Coprimality permits independent choices of their phases, even though each transition advances both at once. The supplement proves access to every subset missing a point of the long cycle for both witness sizes (\textnormal{BinaryWitness.simultaneous} in the overlapping class). Thus when $n\equiv1\bmod3$ and $n\ge19$ the second largest distinct reversal size is $2^{n-2}-15$.
+
+\section{Formal proof and reproducibility}
+The supplementary archive contains the complete proofs of the counting and orbit lemmas invoked above. The public entry points are \textnormal{PrefixFreeReversal.maximum}, \textnormal{PrefixFreeReversal.rigidity} and \textnormal{TopSixteen.spectrum}. The first quantifies over languages on the two-element alphabet and asserts both a universal upper bound and existence at that bound. The residual machine recognizes the language and embeds in every complete recognizing machine, which supplies the interpretation of the cardinalities.
+
+With Lean 4.33.1 available, extract the supplementary ZIP into an empty directory and run \textnormal{python replay.py}. The script checks file hashes, regenerates the certificate sources, builds 59 modules, and checks 85 axiom reports against propositional extensionality, classical choice and quotient soundness. It then runs \textnormal{leanchecker} on five conclusion modules. The numerical generator supplies candidate witnesses; validity is proved within Lean.
+
+\paragraph{Funding and interests.} The author received no funding for this work and declares no competing interests.
+\paragraph{Generative AI use.} OpenAI's ChatGPT and Codex were used to develop and check proof arguments, implement the Lean formalization, and prepare the manuscript. The formal verification covers the statements identified above.
+\begin{thebibliography}{1}
+\bibitem{JS} G. Jir\'askov\'a and J. \v{S}ebej, Reversal of binary regular languages, \emph{Theoretical Computer Science} (2012). \url{https://doi.org/10.1016/j.tcs.2012.05.008}.
+\bibitem{DCFS} J. Jir\'asek, G. Jir\'askov\'a, M. Krausov\'a, P. Mlyn\'ar\v{c}ik and J. \v{S}ebej, Prefix-Free Languages: Right Quotient and Reversal, in \emph{Descriptional Complexity of Formal Systems}, LNCS 8614, Springer, 2014, 210--221.
+\bibitem{J} J. Jir\'asek, G. Jir\'askov\'a, M. Krausov\'a, P. Mlyn\'ar\v{c}ik and J. \v{S}ebej, Prefix-free languages: Left and right quotient and reversal, \emph{Theoretical Computer Science} 610 (2016), 78--90. \url{https://doi.org/10.1016/j.tcs.2015.08.031}.
+\end{thebibliography}
+\end{document}
