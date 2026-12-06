@@ -1,0 +1,9 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'EvenRepair.nonalt_has_100' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenRepair.four_neighbors_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EvenRepair.last_pair_safe' depends on axioms: [propext]
+'EvenRepair.compensation_writes_111' does not depend on any axioms
+'EvenRepair.four_ring_after_repair' does not depend on any axioms
+'EvenRepair.collapse_weight' depends on axioms: [propext, Quot.sound]
+'EvenRepair.four_ring_wait_safe' depends on axioms: [propext]
+RejectLostNeighbor.lean:77:70: error: unsolved goals

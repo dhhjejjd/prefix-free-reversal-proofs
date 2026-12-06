@@ -1,0 +1,14 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'ObstructionKernel.adjacent_alternation' depends on axioms: [propext, Quot.sound]
+'ObstructionKernel.odd_has_same' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObstructionKernel.odd_has_one_zero_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObstructionKernel.free_anchor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObstructionKernel.escape_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ObstructionKernel.lift_or_decrease' does not depend on any axioms
+'ObstructionKernel.phase_update' depends on axioms: [propext, Quot.sound]
+'ObstructionKernel.alt_ne_succ' depends on axioms: [propext, Quot.sound]
+'ObstructionKernel.excluded_not_gate' does not depend on any axioms
+'ObstructionKernel.missing_from_word_normal_form' does not depend on any axioms
+'ObstructionKernel.ratio_num_step' depends on axioms: [propext, Quot.sound]
+RejectParity.lean:93:35: error: omega could not prove the goal:
+RejectPhase.lean:60:51: error: unsolved goals

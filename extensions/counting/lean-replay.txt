@@ -1,0 +1,10 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+'CliqueKernel.fills_component' does not depend on any axioms
+'CliqueKernel.covered_iff_component_independent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueKernel.connected_covered_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CliqueKernel.reflected_edges_inconsistent' depends on axioms: [propext, Quot.sound]
+'CliqueKernel.reflected_and_positive_inconsistent' depends on axioms: [propext, Quot.sound]
+'CliqueKernel.three_balanced_edges' depends on axioms: [propext]
+'CliqueKernel.remove_known_terms' depends on axioms: [propext, Quot.sound]
+'CliqueKernel.radix_roundtrip' depends on axioms: [propext]
+RejectSkipSubtraction.lean:160:6: error: Tactic `rewrite` failed: Did not find an occurrence of the pattern
