@@ -15,4 +15,8 @@ python replay.py
 
 The script regenerates the certificates and checks the Lean proofs. The [clean replay log](replay-log.txt) records the verified declarations. The two standalone Node scripts in checks/ test the concrete automata and the earlier finite cycle bound.
 
-The wider spectrum results in [the working paper](proof/upper-spectrum.tex) and [ranking notes](paper/spectrum-review.txt) extend beyond the current Lean coverage. For n ≥ 19 the formal spectrum theorem covers deficits through 16. The full deficit range up to n−2 still needs a complete formalization.
+The wider spectrum results in [the working paper](proof/upper-spectrum.tex) and [ranking notes](paper/spectrum-review.txt) extend beyond the current Lean coverage. For n ≥ 19 the formal spectrum theorem covers deficits through 16. The later [upper-band theorem](studies/current/ReversalFormal/UpperBandComplete.lean) covers k ≥ 17 and M ≤ k+11, where k=n−2.
+
+## Subsequent studies
+
+[35 research snapshots and verification notes](studies/). The later upper-band classification applies to binary prefix-free languages. Results on unrestricted alphabets and minimum letter rank have different hypotheses.

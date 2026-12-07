@@ -1,0 +1,2671 @@
+ℹ [2/269] Replayed ReversalFormal.CoprimeThree
+info: ReversalFormal/CoprimeThree.lean:354:0: 'ReversalFormal.CoprimeThree.source_prefix_free' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/CoprimeThree.lean:355:0: 'ReversalFormal.CoprimeThree.reached_long' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/CoprimeThree.lean:356:0: 'ReversalFormal.CoprimeThree.reached_short' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/CoprimeThree.lean:357:0: 'ReversalFormal.CoprimeThree.sourceMinimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/CoprimeThree.lean:358:0: 'ReversalFormal.CoprimeThree.reversedResiduals' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [3/269] Replayed ReversalFormal.ConcreteUpper
+info: ReversalFormal/ConcreteUpper.lean:209:0: 'ReversalFormal.CoprimeThree.actual_obstruction_upper' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/ConcreteUpper.lean:210:0: 'ReversalFormal.CoprimeThree.residualUpper_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [4/269] Replayed ReversalFormal.Anchors
+info: ReversalFormal/Anchors.lean:159:0: 'ReversalFormal.CoprimeThree.select_phase' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/Anchors.lean:160:0: 'ReversalFormal.CoprimeThree.localGate_program' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/Anchors.lean:161:0: 'ReversalFormal.CoprimeThree.localGate_long' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/Anchors.lean:162:0: 'ReversalFormal.CoprimeThree.localGate_short' depends on axioms: [propext, Quot.sound]
+ℹ [1127/1508] Replayed ReversalFormal.Repair
+info: ReversalFormal/Repair.lean:135:0: 'ReversalFormal.CoprimeThree.inverseWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/Repair.lean:136:0: 'ReversalFormal.CoprimeThree.localGate_inverse' depends on axioms: [propext, Quot.sound]
+info: ReversalFormal/Repair.lean:137:0: 'ReversalFormal.CoprimeThree.inverse_hole' depends on axioms: [propext, Quot.sound]
+⚠ [1128/1508] Replayed ReversalFormal.TrapAlgebra
+warning: ReversalFormal/TrapAlgebra.lean:75:6: Unused tactic linter: `change F (push (e ^ 0) U) ∧ push (e ^ 0) U 0` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+info: ReversalFormal/TrapAlgebra.lean:140:0: 'ReversalFormal.CoprimeThree.trap_local_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/TrapAlgebra.lean:141:0: 'ReversalFormal.CoprimeThree.inverse_good' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1129/1508] Replayed ReversalFormal.Escape
+info: ReversalFormal/Escape.lean:93:0: 'ReversalFormal.CoprimeThree.concrete_escape' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/Escape.lean:94:0: 'ReversalFormal.CoprimeThree.good_has_hole' depends on axioms: [propext, Quot.sound]
+ℹ [1130/1508] Replayed ReversalFormal.Descent
+info: ReversalFormal/Descent.lean:222:0: 'ReversalFormal.CoprimeThree.escape_realization' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1131/1508] Replayed ReversalFormal.ExactReach
+warning: ReversalFormal/ExactReach.lean:16:41: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [onBit]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+info: ReversalFormal/ExactReach.lean:123:0: 'ReversalFormal.CoprimeThree.good_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/ExactReach.lean:124:0: 'ReversalFormal.CoprimeThree.core_reach_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1132/1508] Replayed ReversalFormal.Count
+warning: ReversalFormal/Count.lean:27:8: This simp argument is unused:
+  Nat.card_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.add_assoc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/Count.lean:54:12: Variable name `X` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _X
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ReversalFormal/Count.lean:125:0: 'ReversalFormal.CoprimeThree.source_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/Count.lean:126:0: 'ReversalFormal.CoprimeThree.modelOfReverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/Count.lean:127:0: 'ReversalFormal.CoprimeThree.reverse_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1133/1508] Replayed ReversalFormal.PaperBridge
+warning: ReversalFormal/PaperBridge.lean:84:11: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/PaperBridge.lean:85:12: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+info: ReversalFormal/PaperBridge.lean:94:0: 'ReversalFormal.CoprimeThree.actualTrap_iff_paperTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: ReversalFormal/PaperBridge.lean:95:0: 'ReversalFormal.CoprimeThree.reverse_card_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1134/1508] Replayed ReversalFormal.GeneratorCase
+warning: ReversalFormal/GeneratorCase.lean:47:11: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/GeneratorCase.lean:48:12: Variable name `L` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _L
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/GeneratorCase.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+info: ReversalFormal/GeneratorCase.lean:75:0: 'ReversalFormal.CoprimeThree.unitPivot_reverse_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [1138/1508] Replayed ReversalFormal.UniversalNormalForm
+warning: ReversalFormal/UniversalNormalForm.lean:152:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1142/1508] Replayed ReversalFormal.UniversalDeficit
+warning: ReversalFormal/UniversalDeficit.lean:42:98: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1156/1508] Replayed ReversalFormal.CoreRotation
+warning: ReversalFormal/CoreRotation.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1157/1508] Replayed ReversalFormal.PairOrbits
+warning: ReversalFormal/PairOrbits.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PairOrbits.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PairOrbits.lean:92:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1232/1508] Replayed ReversalFormal.ExitObstructions
+warning: ReversalFormal/ExitObstructions.lean:13:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.mem_occupied`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitObstructions.lean:15:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.mem_holes`:
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitObstructions.lean:134:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.core_read_pow`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitObstructions.lean:163:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.inverse_shift`:
+  [Fintype A]
+  [DecidableEq A]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq A] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitObstructions.lean:295:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.exit_to_final_exists`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1235/1508] Replayed ReversalFormal.ExitCycleBudget
+warning: ReversalFormal/ExitCycleBudget.lean:14:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.fillCycle_injective`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitCycleBudget.lean:48:8: automatically included section variable(s) unused in theorem `_private.ReversalFormal.ExitCycleBudget.0.ReversalFormal.ExitObstructions.full_fill`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ExitCycleBudget.lean:81:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/ExitCycleBudget.lean:98:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1236/1508] Replayed ReversalFormal.MergeObstructions
+warning: ReversalFormal/MergeObstructions.lean:19:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1237/1508] Replayed ReversalFormal.InternalMergerCuts
+warning: ReversalFormal/InternalMergerCuts.lean:92:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1238/1508] Replayed ReversalFormal.CircularCutBridge
+warning: ReversalFormal/CircularCutBridge.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/CircularCutBridge.lean:104:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1247/1508] Replayed ReversalFormal.OrbitWeights
+warning: ReversalFormal/OrbitWeights.lean:70:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OrbitWeights.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1248/1508] Replayed ReversalFormal.CircularCutCounting
+warning: ReversalFormal/CircularCutCounting.lean:62:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/CircularCutCounting.lean:111:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1250/1508] Replayed ReversalFormal.RunChangeMarkers
+warning: ReversalFormal/RunChangeMarkers.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RunChangeMarkers.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1251/1508] Replayed ReversalFormal.TwoMixedOrbits
+warning: ReversalFormal/TwoMixedOrbits.lean:28:12: This simp argument is unused:
+  z
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hc]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoMixedOrbits.lean:130:87: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ReversalFormal/TwoMixedOrbits.lean:130:87: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1252/1508] Replayed ReversalFormal.AsymmetricMixedOrbits
+warning: ReversalFormal/AsymmetricMixedOrbits.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/AsymmetricMixedOrbits.lean:30:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/AsymmetricMixedOrbits.lean:179:38: This simp argument is unused:
+  List.count_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/AsymmetricMixedOrbits.lean:206:30: This simp argument is unused:
+  List.count_append
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [grouped, List.count_replicate, hu, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/AsymmetricMixedOrbits.lean:206:48: This simp argument is unused:
+  List.count_replicate
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [grouped, List.count_append, hu, hv]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1253/1508] Replayed ReversalFormal.BalancedBoundary
+warning: ReversalFormal/BalancedBoundary.lean:30:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:38:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:39:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:106:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:141:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:163:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:164:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:169:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:170:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:175:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BalancedBoundary.lean:176:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1254/1508] Replayed ReversalFormal.RareStepIntervals
+warning: ReversalFormal/RareStepIntervals.lean:81:9: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/RareStepIntervals.lean:101:9: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/RareStepIntervals.lean:159:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/RareStepIntervals.lean:174:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RareStepIntervals.lean:175:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RareStepIntervals.lean:245:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RareStepIntervals.lean:246:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1256/1508] Replayed ReversalFormal.GapPatterns
+warning: ReversalFormal/GapPatterns.lean:56:41: Variable name `hm` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hm
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1258/1508] Replayed ReversalFormal.GapMain
+warning: ReversalFormal/GapMain.lean:55:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GapMain.lean:75:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GapMain.lean:88:66: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GapMain.lean:101:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GapMain.lean:124:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GapMain.lean:127:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1346/1508] Replayed ReversalFormal.SubgroupCuts
+warning: ReversalFormal/SubgroupCuts.lean:72:4: Unused tactic linter: `change AddSubgroup.closure (H.subtype '' ({ p, q } : Set H)) = H` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1347/1508] Replayed ReversalFormal.PureCosetFamily
+warning: ReversalFormal/PureCosetFamily.lean:75:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1349/1508] Replayed ReversalFormal.AntipodalTransversals
+warning: ReversalFormal/AntipodalTransversals.lean:29:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/AntipodalTransversals.lean:30:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/AntipodalTransversals.lean:48:16: This simp argument is unused:
+  ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [Ne.symm ne, hδ]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/AntipodalTransversals.lean:48:30: This simp argument is unused:
+  hδ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [ne, Ne.symm ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/AntipodalTransversals.lean:98:40: This simp argument is unused:
+  ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, Ne.symm ne, a]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/AntipodalTransversals.lean:99:53: This simp argument is unused:
+  ne
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, Ne.symm ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1351/1508] Replayed ReversalFormal.SmallCircularCounts
+warning: ReversalFormal/SmallCircularCounts.lean:54:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SmallCircularCounts.lean:55:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1352/1508] Replayed ReversalFormal.NonGeneratingBounds
+warning: ReversalFormal/NonGeneratingBounds.lean:81:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/NonGeneratingBounds.lean:88:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1353/1508] Replayed ReversalFormal.GeneratedWeak
+warning: ReversalFormal/GeneratedWeak.lean:29:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/GeneratedWeak.lean:55:5: Variable name `hs` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hs
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/GeneratedWeak.lean:142:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1354/1508] Replayed ReversalFormal.EvenUnitSharp
+warning: ReversalFormal/EvenUnitSharp.lean:65:60: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/EvenUnitSharp.lean:68:65: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1355/1508] Replayed ReversalFormal.PureFiberCount
+warning: ReversalFormal/PureFiberCount.lean:44:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PureFiberCount.lean:45:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1356/1508] Replayed ReversalFormal.PureFibersExtra
+warning: ReversalFormal/PureFibersExtra.lean:21:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PureFibersExtra.lean:79:6: Unused tactic linter: `change ¬(0 : ZMod m) ∈ insert (s + s) (fullFiber H (qMap H t))` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ReversalFormal/PureFibersExtra.lean:133:8: automatically included section variable(s) unused in theorem `_private.ReversalFormal.PureFibersExtra.0.ReversalFormal.ShortestCircular.edgeSites_translate`:
+  [NeZero m]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NeZero m] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/PureFibersExtra.lean:163:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PureFibersExtra.lean:164:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1358/1508] Replayed ReversalFormal.OutsideNonemptyMerge
+warning: ReversalFormal/OutsideNonemptyMerge.lean:8:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1359/1508] Replayed ReversalFormal.CircularSharp
+warning: ReversalFormal/CircularSharp.lean:11:2: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ReversalFormal/CircularSharp.lean:136:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1360/1508] Replayed ReversalFormal.OutsideTwo
+warning: ReversalFormal/OutsideTwo.lean:30:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ReversalFormal/OutsideTwo.lean:31:6: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1361/1508] Replayed ReversalFormal.OneHolePhases
+warning: ReversalFormal/OneHolePhases.lean:125:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OneHolePhases.lean:124:20: This simp argument is unused:
+  u.2.prop
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fillCycle] at J
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1364/1508] Replayed ReversalFormal.ShortOrbitProduct
+warning: ReversalFormal/ShortOrbitProduct.lean:102:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1365/1508] Replayed ReversalFormal.LongOrbitWeights
+warning: ReversalFormal/LongOrbitWeights.lean:18:59: This simp argument is unused:
+  c.symm_apply_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [longOccupied, mem_occupied, Function.comp_apply] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LongOrbitWeights.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/LongOrbitWeights.lean:77:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1366/1508] Replayed ReversalFormal.GatePredecessor
+warning: ReversalFormal/GatePredecessor.lean:10:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.coreWrite_core`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/GatePredecessor.lean:16:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.coreWrite_final`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/GatePredecessor.lean:20:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.coreWrite_sink`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1367/1508] Replayed ReversalFormal.GeneralGateInverse
+warning: ReversalFormal/GeneralGateInverse.lean:29:17: This simp argument is unused:
+  nz
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [gate, zp, P.pivot_ne_zero] at E
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/GeneralGateInverse.lean:166:35: This simp argument is unused:
+  el
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [coreTurn, Retained]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/GeneralGateInverse.lean:167:35: This simp argument is unused:
+  es
+
+Hint: Omit it from the simp argument list.
+  [apply] simp_all [coreTurn, Retained]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1368/1508] Replayed ReversalFormal.GeneralRepair
+warning: ReversalFormal/GeneralRepair.lean:21:43: Variable name `hd` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hd
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/GeneralRepair.lean:151:10: This simp argument is unused:
+  Finset.erase_eq_of_notMem no
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, bitCount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/GeneralRepair.lean:156:15: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bitCount, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1371/1508] Replayed ReversalFormal.GeneralReachReduction
+warning: ReversalFormal/GeneralReachReduction.lean:50:27: Variable name `h` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _h
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1372/1508] Replayed ReversalFormal.GeneralWitnessEndpoint
+warning: ReversalFormal/GeneralWitnessEndpoint.lean:37:4: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ReversalFormal/GeneralWitnessEndpoint.lean:40:10: This simp argument is unused:
+  Nat.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1373/1508] Replayed ReversalFormal.GeneralLocalRepair
+warning: ReversalFormal/GeneralLocalRepair.lean:54:15: Variable name `hk` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hk
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/GeneralLocalRepair.lean:55:25: Variable name `lh` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _lh
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1376/1508] Replayed ReversalFormal.FourWitnessReach
+warning: ReversalFormal/FourWitnessReach.lean:86:70: Unused tactic linter: `decide` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ReversalFormal/FourWitnessReach.lean:86:70: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ReversalFormal/FourWitnessReach.lean:164:27: This simp argument is unused:
+  n.1.symm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fourMask, n.1, n.2.1, n.2.2.1, n.2.2.1.symm]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1377/1508] Replayed ReversalFormal.ThreeGatePredecessor
+warning: ReversalFormal/ThreeGatePredecessor.lean:64:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1378/1508] Replayed ReversalFormal.AllLongRead
+warning: ReversalFormal/AllLongRead.lean:88:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1380/1508] Replayed ReversalFormal.OneFlipFull
+warning: ReversalFormal/OneFlipFull.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OneFlipFull.lean:86:34: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1381/1508] Replayed ReversalFormal.ThreeMissingFull
+warning: ReversalFormal/ThreeMissingFull.lean:39:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1386/1508] Replayed ReversalFormal.LongWeightBudget
+warning: ReversalFormal/LongWeightBudget.lean:79:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1387/1508] Replayed ReversalFormal.TwoFreeLong
+warning: ReversalFormal/TwoFreeLong.lean:10:8: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.setBit_at`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/TwoFreeLong.lean:13:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.setBit_other`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1390/1508] Replayed ReversalFormal.TopBandPower
+warning: ReversalFormal/TopBandPower.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1392/1508] Replayed ReversalFormal.OddPrimeNecessity
+warning: ReversalFormal/OddPrimeNecessity.lean:8:20: Variable name `q2` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _q2
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1393/1508] Replayed ReversalFormal.FirstWitnesses
+warning: ReversalFormal/FirstWitnesses.lean:222:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/FirstWitnesses.lean:245:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1398/1508] Replayed ReversalFormal.OddCarrierPhase
+warning: ReversalFormal/OddCarrierPhase.lean:15:8: This simp argument is unused:
+  Nat.add_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/OddCarrierPhase.lean:57:10: This simp argument is unused:
+  Nat.add_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1402/1508] Replayed ReversalFormal.UpperBandComplete
+warning: ReversalFormal/UpperBandComplete.lean:45:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1419/1508] Replayed ReversalFormal.PhaseColorCount
+warning: ReversalFormal/PhaseColorCount.lean:37:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/PhaseColorCount.lean:54:0: automatically included section variable(s) unused in theorem `ReversalFormal.PhaseColorCount.respects_union_iff`:
+  [Fintype A]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype A] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/PhaseColorCount.lean:67:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1422/1508] Replayed ReversalFormal.ActualPhaseColors
+warning: ReversalFormal/ActualPhaseColors.lean:12:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.shortPhasePerm_zpow_val`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ActualPhaseColors.lean:23:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.respects_phase_iff`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ActualPhaseColors.lean:56:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.phaseOneHole_on`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/ActualPhaseColors.lean:61:0: automatically included section variable(s) unused in theorem `ReversalFormal.ExitObstructions.phaseOneHole_off`:
+  [Fintype Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1423/1508] Replayed ReversalFormal.BadPhaseBudget
+warning: ReversalFormal/BadPhaseBudget.lean:15:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BadPhaseBudget.lean:101:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/BadPhaseBudget.lean:100:20: This simp argument is unused:
+  z.1.prop
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [fillCycle] at G
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1424/1508] Replayed ReversalFormal.DisjointThreePhase
+warning: ReversalFormal/DisjointThreePhase.lean:77:4: Try `simp at J` instead of `simpa using J`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1426/1508] Replayed ReversalFormal.OddPrimePhasePin
+warning: ReversalFormal/OddPrimePhasePin.lean:9:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OddPrimePhasePin.lean:10:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OddPrimePhasePin.lean:40:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/OddPrimePhasePin.lean:127:2: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1428/1508] Replayed ReversalFormal.EvenMixedInvariant
+warning: ReversalFormal/EvenMixedInvariant.lean:103:4: Unused tactic linter: `change _ ∨ _ ∨ _` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1429/1508] Replayed ReversalFormal.EvenMixedCounterexamples
+warning: ReversalFormal/EvenMixedCounterexamples.lean:40:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/EvenMixedCounterexamples.lean:56:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/EvenMixedCounterexamples.lean:183:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/EvenMixedCounterexamples.lean:192:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1434/1508] Replayed ReversalFormal.CanonicalPotential
+warning: ReversalFormal/CanonicalPotential.lean:290:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/CanonicalPotential.lean:299:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/CanonicalPotential.lean:635:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/CanonicalPotential.lean:644:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/CanonicalPotential.lean:689:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1435/1508] Replayed ReversalFormal.TwoPhaseMacro
+warning: ReversalFormal/TwoPhaseMacro.lean:47:47: Unused tactic linter: `rfl` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ReversalFormal/TwoPhaseMacro.lean:47:47: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ReversalFormal/TwoPhaseMacro.lean:247:22: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [swapInverse, E, t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:337:12: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show j₁ ≠ j₂ by dsimp [j₁, j₂]; omega, el, Tj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:344:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [NE, show j₁ + 1 ≠ j₁ + 2 by omega, m0, ec, Tj1m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:344:17: This simp argument is unused:
+  show j₁ + 1 ≠ j₁ + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, NE, m0, ec, Tj1m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:365:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:368:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show j₂ + 1 ≠ j₂ + 2 by omega, m0, X1chain]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:368:14: This simp argument is unused:
+  show j₂ + 1 ≠ j₂ + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, m0, X1chain]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseMacro.lean:593:40: Unused tactic linter: `omega` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: ReversalFormal/TwoPhaseMacro.lean:593:40: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ReversalFormal/TwoPhaseMacro.lean:539:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/TwoPhaseMacro.lean:539:43: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/TwoPhaseMacro.lean:593:62: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/TwoPhaseMacro.lean:937:8: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1436/1508] Replayed ReversalFormal.TwoPhaseBoundary
+warning: ReversalFormal/TwoPhaseBoundary.lean:566:26: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ReversalFormal/TwoPhaseBoundary.lean:747:48: Variable name `D4` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _D4
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/TwoPhaseBoundary.lean:780:22: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [row, swapInverse, non0, non2, m0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseBoundary.lean:792:12: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [swapInverse]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/TwoPhaseBoundary.lean:764:8: Unused tactic linter: `change (turn j 1).val % 2 = j.val % 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1437/1508] Replayed ReversalFormal.TwoPhaseComplete
+warning: ReversalFormal/TwoPhaseComplete.lean:203:5: Variable name `C` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _C
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/TwoPhaseComplete.lean:203:22: Variable name `empty` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _empty
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/TwoPhaseComplete.lean:372:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [1439/1508] Replayed ReversalFormal.TwoPhaseLengthTwo
+warning: ReversalFormal/TwoPhaseLengthTwo.lean:82:20: Variable name `Y` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _Y
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/TwoPhaseLengthTwo.lean:294:32: Variable name `tail` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _tail
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1440/1508] Replayed ReversalFormal.TwoPhaseLengthTwoComplete
+warning: ReversalFormal/TwoPhaseLengthTwoComplete.lean:297:10: `push_neg` has been deprecated. Prefer using `push Not` instead.
+If you'd rather continue using `push_neg` in your project, you can implement it as follows:
+```
+open Lean.Parser.Tactic in
+macro "push_neg" cfg:optConfig loc:(location)? : tactic =>
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+⚠ [1441/1508] Replayed ReversalFormal.ParitySwap
+warning: ReversalFormal/ParitySwap.lean:373:15: Variable name `hr` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _hr
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/ParitySwap.lean:462:17: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [bitCount, ite_true]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1442/1508] Replayed ReversalFormal.ParitySwapBarrier
+warning: ReversalFormal/ParitySwapBarrier.lean:39:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/ParitySwapBarrier.lean:49:29: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ReversalFormal/ParitySwapBarrier.lean:67:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [1449/1508] Replayed ReversalFormal.ParityEmptyShuttle
+warning: ReversalFormal/ParityEmptyShuttle.lean:51:59: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [row, swapInverse, non0, non2, m0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityEmptyShuttle.lean:63:12: This simp argument is unused:
+  V
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [swapInverse]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityEmptyShuttle.lean:20:8: Unused tactic linter: `change (turn j 1).val % 2 = j.val % 2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1450/1508] Replayed ReversalFormal.ParitySmall
+warning: ReversalFormal/ParitySmall.lean:250:22: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [swapInverse, E, t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1452/1508] Replayed ReversalFormal.ParityFrozen
+warning: ReversalFormal/ParityFrozen.lean:27:26: try 'simp' instead of 'simpa'
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1453/1508] Replayed ReversalFormal.ParityDimer
+warning: ReversalFormal/ParityDimer.lean:25:22: This simp argument is unused:
+  H
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [swapInverse, E, t]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:106:12: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show j₁ ≠ j₂ by dsimp [j₁, j₂]; omega, el, Tj1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:113:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [NE, show j₁ + 1 ≠ j₁ + 2 by omega, m0, ec, Tj1m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:113:17: This simp argument is unused:
+  show j₁ + 1 ≠ j₁ + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, NE, m0, ec, Tj1m]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:141:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:144:12: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [show j₂ + 1 ≠ j₂ + 2 by omega, m0, X1chain]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ParityDimer.lean:144:14: This simp argument is unused:
+  show j₂ + 1 ≠ j₂ + 2 by omega
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, m0, X1chain]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1466/1508] Replayed ReversalFormal.ArbitraryEvenPhaseObstruction
+warning: ReversalFormal/ArbitraryEvenPhaseObstruction.lean:64:10: This simp argument is unused:
+  A
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [B, C] at E
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ArbitraryEvenPhaseObstruction.lean:64:12: This simp argument is unused:
+  B
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [A, C] at E
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/ArbitraryEvenPhaseObstruction.lean:141:6: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1469/1508] Replayed ReversalFormal.CosetPhaseCounting
+warning: ReversalFormal/CosetPhaseCounting.lean:136:26: This simp argument is unused:
+  dif_neg
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [dif_pos, A, B]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1470/1508] Replayed ReversalFormal.GeneralPivotGate
+warning: ReversalFormal/GeneralPivotGate.lean:282:30: This simp argument is unused:
+  Nat.mod_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero] at H
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/GeneralPivotGate.lean:296:30: This simp argument is unused:
+  Nat.mod_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero] at J
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/GeneralPivotGate.lean:307:32: This simp argument is unused:
+  Nat.mod_mod
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Nat.add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1473/1508] Replayed ReversalFormal.FocusedGateLift
+warning: ReversalFormal/FocusedGateLift.lean:12:4: Unused tactic linter: `all_goals try contradiction` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1476/1508] Replayed ReversalFormal.BlockProfileReversal
+warning: ReversalFormal/BlockProfileReversal.lean:153:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1477/1508] Replayed ReversalFormal.WeightedProfileEdges
+warning: ReversalFormal/WeightedProfileEdges.lean:40:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1478/1508] Replayed ReversalFormal.PaletteReversal
+warning: ReversalFormal/PaletteReversal.lean:33:8: automatically included section variable(s) unused in theorem `_private.ReversalFormal.PaletteReversal.0.ReversalFormal.AlphabetReversal.palette_weight_invariant`:
+  [Fintype U]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/PaletteReversal.lean:134:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.palette_accessible`:
+  [Fintype U]
+  [Fintype V]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype U] [Fintype V] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [1479/1508] Replayed ReversalFormal.BoundedProfileDP
+warning: ReversalFormal/BoundedProfileDP.lean:33:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.boundedGrid_exact`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/BoundedProfileDP.lean:68:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.selected_assignment`:
+  [Fintype J]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype J] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/BoundedProfileDP.lean:120:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.destinationVector_fiber`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/BoundedProfileDP.lean:151:19: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1480/1508] Replayed ReversalFormal.ConcreteFocus
+warning: ReversalFormal/ConcreteFocus.lean:152:34: This simp argument is unused:
+  h
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [bitCount]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1481/1508] Replayed ReversalFormal.FocusedRepair
+warning: ReversalFormal/FocusedRepair.lean:31:29: This simp argument is unused:
+  U.pivot_ne_zero
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [back, gate, single, Ne.symm U.pivot_ne_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/FocusedRepair.lean:38:31: This simp argument is unused:
+  i0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [back, gate, single, io, chainHead, m0, N]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/FocusedRepair.lean:47:27: Variable name `U` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _U
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [1484/1508] Replayed ReversalFormal.SingleReadoutReversal
+warning: ReversalFormal/SingleReadoutReversal.lean:267:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SingleReadoutReversal.lean:268:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1486/1508] Replayed ReversalFormal.SingularCatalogue
+warning: ReversalFormal/SingularCatalogue.lean:108:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1487/1508] Replayed ReversalFormal.SpectrumDuality
+warning: ReversalFormal/SpectrumDuality.lean:72:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumDuality.lean:73:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumDuality.lean:80:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumDuality.lean:87:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumDuality.lean:88:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumDuality.lean:95:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1488/1508] Replayed ReversalFormal.LowRankSpectrum
+warning: ReversalFormal/LowRankSpectrum.lean:18:8: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.polar_none`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:20:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.polar_injective`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:29:8: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.polar_complement`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:34:8: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.polar_zero`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:38:8: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.polar_ones`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:87:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.low_hit_iff`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:97:50: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polarBits, K, zeroBits]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LowRankSpectrum.lean:99:50: This simp argument is unused:
+  E
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polarBits, K]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LowRankSpectrum.lean:103:48: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [D, lowDFA, polarBits, singletonBits]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LowRankSpectrum.lean:170:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.two_hit_iff`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/LowRankSpectrum.lean:190:48: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H1, H0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LowRankSpectrum.lean:194:48: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H1, H0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/LowRankSpectrum.lean:207:46: This simp argument is unused:
+  K
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, L]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1489/1508] Replayed ReversalFormal.UnrestrictedSpectrum
+warning: ReversalFormal/UnrestrictedSpectrum.lean:8:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.singletonBits_inj`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/UnrestrictedSpectrum.lean:13:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.singletonBits_ne_zero`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/UnrestrictedSpectrum.lean:78:59: This simp argument is unused:
+  Fintype.card_fun
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [U, Finset.card_erase_of_mem (Finset.mem_univ _)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/UnrestrictedSpectrum.lean:135:42: This simp argument is unused:
+  J
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [polarBits, singletonBits, Ne.symm J] at F
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1490/1508] Replayed ReversalFormal.SpectrumRankBound
+warning: ReversalFormal/SpectrumRankBound.lean:67:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumRankBound.lean:68:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1491/1508] Replayed ReversalFormal.SpectrumRankSharp
+warning: ReversalFormal/SpectrumRankSharp.lean:22:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumRankSharp.lean:103:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumRankSharp.lean:104:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumRankSharp.lean:119:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1492/1508] Replayed ReversalFormal.SingleCopyFactor
+warning: ReversalFormal/SingleCopyFactor.lean:22:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.spinMask_zero`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/SingleCopyFactor.lean:26:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.spinMask_add`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/SingleCopyFactor.lean:31:0: automatically included section variable(s) unused in theorem `ReversalFormal.AlphabetReversal.pow_jump_comm`:
+  [DecidableEq Q]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Q] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: ReversalFormal/SingleCopyFactor.lean:48:40: This simp argument is unused:
+  E.mpr
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [E, C]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1493/1508] Replayed ReversalFormal.PairedCopyRows
+warning: ReversalFormal/PairedCopyRows.lean:39:8: Unused tactic linter: `change
+  (rowPair (copyMove mate (i, b) _) i).1 = (rowPair (copyMove mate (i, b) _) i).2` does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [1495/1508] Replayed ReversalFormal.CutWordCount
+warning: ReversalFormal/CutWordCount.lean:178:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/CutWordCount.lean:180:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1497/1508] Replayed ReversalFormal.SeparatedExitCopy
+warning: ReversalFormal/SeparatedExitCopy.lean:201:27: Try `simp at H` instead of `simpa using H`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ReversalFormal/SeparatedExitCopy.lean:203:29: Try `simp at H` instead of `simpa using H`
+
+Note: This linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [1499/1508] Replayed ReversalFormal.SeparatedExitCount
+warning: ReversalFormal/SeparatedExitCount.lean:131:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SeparatedExitCount.lean:149:20: This simp argument is unused:
+  Nat.card_sum
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Q, Core, N]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [1501/1508] Replayed ReversalFormal.RankTradeoff
+warning: ReversalFormal/RankTradeoff.lean:26:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RankTradeoff.lean:71:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RankTradeoff.lean:100:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RankTradeoff.lean:151:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RankTradeoff.lean:181:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/RankTradeoff.lean:182:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1502/1508] Replayed ReversalFormal.RankMiddleWitness
+warning: ReversalFormal/RankMiddleWitness.lean:23:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1503/1508] Replayed ReversalFormal.SpectrumAlphabetPruning
+warning: ReversalFormal/SpectrumAlphabetPruning.lean:89:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumAlphabetPruning.lean:140:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SpectrumAlphabetPruning.lean:141:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1504/1508] Replayed ReversalFormal.ExactLetterRank
+warning: ReversalFormal/ExactLetterRank.lean:24:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/ExactLetterRank.lean:26:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/ExactLetterRank.lean:27:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/ExactLetterRank.lean:47:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/ExactLetterRank.lean:57:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1505/1508] Replayed ReversalFormal.SaturatedAlphabetTradeoff
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:11:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:22:33: Variable name `N` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _N
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:41:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:42:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:86:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/SaturatedAlphabetTradeoff.lean:149:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [1506/1508] Built ReversalFormal.MaxCompressionAlphabet (1.7s)
+warning: ReversalFormal/MaxCompressionAlphabet.lean:73:10: This simp argument is unused:
+  Fin.val_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Nat.mod_eq_of_lt (show 1 < k + 2 by omega)] at K
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:171:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:189:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:190:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:218:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:219:4: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:236:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+warning: ReversalFormal/MaxCompressionAlphabet.lean:237:2: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+✔ [1507/1508] Built ReversalFormal (1.1s)
+Build completed successfully (1508 jobs).
+'ReversalFormal.CoprimeThree.source_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.CoprimeThree.core_reach_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.CoprimeThree.actualTrap_iff_paperTrap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.CoprimeThree.reverse_card_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.CoprimeThree.unitPivot_reverse_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.coreGate_long' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.coreGate_short' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.coreGate_chain' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.compatible_actual_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.isPrefixFree' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.source_accessible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.reverseResiduals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.nonempty_reverse_core' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.gate_short_incoming' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.short_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.chain_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.source_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.obstruction_upper' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.reverse_card_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.reverse_card_of_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.prefixNormalForm' depends on axioms: [propext, Classical.choice]
+'ReversalFormal.PrefixNormalForm.reverse_core' depends on axioms: [propext]
+'ReversalFormal.prefix_reverse_card_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.witness_budget' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.exit_at_least_thirteen' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.extra_orbit_exceeds_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.mixed_normal_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.two_interval_valid' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.one_interval_valid' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.mixed_equal_remainder' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.two_off_cycle_exceeds_budget' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.PrefixNormalForm.suffix_summary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.pre_merger' does not depend on any axioms
+'ReversalFormal.PrefixNormalForm.pre_exit' does not depend on any axioms
+'ReversalFormal.TopBand.witness_budget_eleven' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.extra_orbit_above_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.extra_six' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.extra_twenty' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.eighteenth_extra_pair' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.TopBand.eighteenth_parity_pair' depends on axioms: [propext]
+'ReversalFormal.TopBand.close_weights_orbit_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.capped_weight_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.stabilizer_dvd_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.translation_repeated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.two_orbit_count_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.TopBand.seven_excluded_masks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PrefixNormalForm.bad_letter_has_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PrefixNormalForm.two_bad_letters_restrict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.Restriction.both_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PrefixNormalForm.residual_add_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PrefixNormalForm.two_bad_letters_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PrefixNormalForm.unique_perm_of_small_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.coreMissing_pow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.cycle_period_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.simultaneous_cycle_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.small_reversal_deficit_unique_permutation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.cycle_period_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PairOrbits.pair_same_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PairOrbits.pair_card_prod' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.hit_two_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.large_seed_forbids_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.two_exits_exceed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.single_exit_of_small_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.no_merge_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.merger_of_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.full_cycle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.exit_cycle_length_and_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.top_band_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.no_cross_merge_of_small_deficit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.internal_cut_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.internal_cut_deficit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.circular_deficit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.all_mergers_outside_from_circular_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.valid_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.valid_union_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.count_from_two_translation_orbits' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ShortestCircular.shortest_zmod_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.arc_next' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.ShortestCircular.visited_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.mixed_shortest_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.two_mixed_orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.two_mixed_top_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.mixed_not_balanced_top_range' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ShortestCircular.mixed_top_only_two_exceptions' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ShortestCircular.no_exceptions_two_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.twistedTrace_five' depends on axioms: [propext]
+'ReversalFormal.ShortestCircular.twistedTrace_nine' depends on axioms: [propext]
+'ReversalFormal.ShortestCircular.twistedTrace_ten' depends on axioms: [propext]
+'ReversalFormal.ShortestCircular.rare_relation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.rare_normalized_large_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.rare_small_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.normalized_rare_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.balanced_word_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.unit_gap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.two_three_gap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.normalized_rare_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.rare_repeated_step_invertible' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ShortestCircular.rare_generated_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.generated_mixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.coset_cuts_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.coordinate_coset_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.at_least_four_six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_quotient_large_weak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_index_two_types' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_many_fibers_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.antipodal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.generated_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.nonGenerating_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.circular_weaker_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.all_mergers_outside_if_outside_nonempty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ShortestCircular.even_unit_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_additional_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_two_outliers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.pure_two_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.generated_pure_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.circular_sharp_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.circular_count_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.all_mergers_outside' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.two_outside_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_outside_minimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.reversal_deficit_at_least_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.perm_pow_rep_zpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.fixed_phase_iff_dvd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.one_hole_phase_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.fin_three_phase_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_short_periods' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_short_unique_merger' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.missing_short_long_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.nonconstant_short_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.full_long_missing_short_constant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.long_shift_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.long_shift_repeated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.ordinaryGate_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.ordinaryGate_fiber_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.gate_predecessor_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.missing_gate_predecessor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.gate_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_only_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.unique_collision_unread_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.aligned_missing_predecessors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.all_long_read_short_read_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.all_long_read_no_short_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_not_all_long_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.one_flip_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.gate_missing_full_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_align_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_extra_full_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_first_deficit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.long_multi_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.long_two_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.long_three_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.set_true_longWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.no_short_unread_of_compatible_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.three_consecutive_predecessors' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.three_outside_deficit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.top_band_eight_or_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.reversal_eight_or_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.coreWrite_read' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.rotated_gate_of_heavy_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.all_long_read_global_hole_missing' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.blocked_mask_single_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.missing_long_full_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.extra_deficit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.deficit_exact_power_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.every_long_hole_hit_of_exact' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.every_coloring_has_merge_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.merge_same_short_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.even_phase_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.exact_deficit_odd_prime_power' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.upper_band_odd_prime_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.base_retained_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.retained_coreGate_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.standard_repair_longMass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_phase_pair' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.standard_mixed_long_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.standard_pure_pair_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.reach_complete_from_remaining_pure' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.standard_goodLong_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.standard_reverse_count_of_complete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.arithmetic_witness_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fourUndo_back' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.four_pure_short_chain_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.four_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.three_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.deficit_eight_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.deficit_sixteen_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.deficit_eight_by_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.deficit_sixteen_by_residue' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.coreGate_splice_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_short_regular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_short_dup_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_chain_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_chain_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_splice_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.repair_actual_light' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.three_quiet_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.three_wait_ready' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.three_single_long_reduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.three_chain_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.three_chain_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.top_band_three_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.choose_long_phase_avoiding' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.zero_pair_in_class' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.sparse_triple_in_class' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.odd_quiet_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_wait_short_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_align_or_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_switch_triple' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_reduce_long_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_remaining_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.upper_band_odd_prime_sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.upper_band_classification' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.deficit_32_at_34' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.deficit_512_at_851' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PhaseColorCount.colorEquiv' depends on axioms: [Quot.sound]
+'ReversalFormal.PhaseColorCount.component_color_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.PhaseColorCount.phase_union_color_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.phase_reduced_period' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.independent_short_phase_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.phase_compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.actual_phase_color_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.bad_phase_deficit_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.disjoint_three_mergers_exceed_band' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.prime_phase_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.disjoint_prime_merger_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.disjoint_prime_mergers_excluded_top' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.ExitObstructions.no_merge_local_not_reachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.general_last_gate' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.reachable_has_local_phase' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.alternating_phase_reached' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.blockedTarget_has_local_phase' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.blocked_phase_certificate' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.blockedTarget_unreachable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.predecessor_seven_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.predecessor_nineteen_actual' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.every_predecessor_fails_local' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.every_phase_reachable_if_no_chain_or_one_phase' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.alternating_rows_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.mixed_identity_two_step_obstruction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.mixed_odd_index_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonicalPhase_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonicalPhase_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonicalPhase_preserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonicalCandidate_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonicalCandidate_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.ordinaryFiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.twoStepCheck_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.twoStepCheck_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.twisted_example_rejected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.alternating_example_passes' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.ordinary_potential_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.canonical_gate_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.inverse_potential_nonincrease_iff' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.inverse_potential_strict_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.short_single_canonical_incomplete' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.threeLong_not_canonical' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.zeroTies_iff_inverse_orbit_closed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.hit_but_no_monotone_inverse' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.every_word_overshoots' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.some_word_peaks_at_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.exact_minimum_peak_five' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.swapInverse_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.five_step_dimer_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.dimer_window_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.dimer_window_of_zeroTies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.zeroTies_dimer_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.single_dimer_cap_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.single_dimer_not_cap_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.aligned_long_boundary_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.create_aligned_long_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.nonempty_long_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.empty_long_eleven_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.full_chain_singleton_window_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.full_chain_frozen_plateau_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.zero_long_shuttle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.receiver_before_short_one' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.drain_isolated_short_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_buffered_descent_major_cases' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_local_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_local_prefix_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_reachable_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_residual_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_reversal_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_standard_6_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_standard_10_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.two_phase_standard_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.safe_capture_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.unsafe_splice_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.missing_one_capture_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.alter_splice_then_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.eleven_descent_or_uniform_barrier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.uniform_alternating_window_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.length_two_eleven_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_local_prefix_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_reachable_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_residual_equiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_reversal_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_standard_2_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.length_two_standard_2_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.identity_two_phase_reversal_card_all_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.identity_two_phase_standard_all_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.twistedInverse_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.longPull_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.twisted_hole_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_aligned_boundary_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_plateau_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_nonempty_long_many_holes_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.respects_parity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.word_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.all_words_overshoot' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.exact_peak_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.residual_long_boundary_is_adjacent_pair' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.twisted_adjacent_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_nonexceptional_nonempty_long_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_exceptional_borrow_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_nonempty_long_unit_rise_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_local_capped_using_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_reachable_iff_local_using_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_reversal_card_using_empty' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_empty_long_eleven_unit_rise_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.emptyLongParitySolver_of_no_eleven' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.uniform_sublevel_of_buffered_descent' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.sublevel_unreachable_iff_separator' does not depend on any axioms
+'ReversalFormal.GeneralGates.corePeak_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.actualWordPeakLE_iff_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_dimer_peak_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.nonidentity_core_word_peak_thirteen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_no_eleven_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_peak_bound_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_core_peak_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_reachable_iff_local_all_lengths' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_model_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.nonidentity_example_reversal_card' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.parity_actual_word_peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.crossing_no_local_predecessor' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.crossing_missing_local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.reverse_card_add_missing_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.crossing_reversal_count_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.infinite_crossed_two_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.crossed_6_8_1_is_not_parity_preserving_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.pivot_parity_two_step_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_image_unanchored_history' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.localPredecessors_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.mixed_exact_depth_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.reverse_short_word' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.binary_reversal_two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.unlabelled_binary_prefixfree_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.midpointBit_spec' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.inverse_midpoint_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.inverse_word_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.twist_same_long' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_aligned_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_triples_double_descent' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_borrow' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_nonempty_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_peak_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_reachable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.odd_pivot_model_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.oddCrossWitness_not_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.oddCrossWitness_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.seamMask_diagnostics' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.unit_pivot_two_phase_global_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.unit_pivot_two_phase_count_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_global_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_count_dichotomy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_uniform_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.generatingCrossWitness_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.even_pivot_image_missing_linear_in_short' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.even_image_quantitative_reversal_upper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.even_pivot_image_example_10_12_1' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.reached_has_every_coset_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fixed_coset_reversal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.threeNonGen_odd_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.threeNonGen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_exact_peak_transport' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.jointPhase_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fixed_coset_phase_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.threeNonGen_joint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.pivotInverse_actual_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.pivotInverse_keeps_all_block_holes' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.GeneralGates.pivot_gcd_reduction_parameters' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.GeneralGates.pivotCosetCoordinates_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.reducedPivot_odd_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.embedZeroBlock_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.liftPartition_pullback' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.outside_cost_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.focused_raw_gate_lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.FocusedLift.reverse_to_single' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.focused_unit_buffer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.arbitraryResidualEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.hit_last_singular' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.hit_collision_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.profile_exact' depends on axioms: [Quot.sound]
+'ReversalFormal.AlphabetReversal.block_reversal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.block_edge_weighted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.liftBinary_residual' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.palette_reversal_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.paletteMachine_properties' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.boundedGrid_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.boundedGrid_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.edgeTable_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.block_table_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.concreteFocusedLift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.focused_singleton_repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.large_aligned_focus' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fixed_coset_odd_actual_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fixed_coset_odd_hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.fixed_coset_phase_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.threeNonGen_joint_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.exchangingCoset_not_fixed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.exchangingCoset_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.readout_mask_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.readout_accessible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.readout_reversal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.anchored_readout_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.recover_leading_count' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.catalogue_hit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.kernelMask_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.catalogue_card_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.catalogueResidualEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.sourceResidualEquiv' depends on axioms: [Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.spectrumPair_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.low_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.two_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.spectrum_up' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.unrestricted_reversal_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.AlphabetReversal.reversed_rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.rank_four_full_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.saturated_rank_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.rank_four_is_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.copyMachine_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.pairedCopy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.pairedMachine_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.cut_word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.pairedMachine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.pairedMachine_binary_spectrum' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.SeparatedExitCopy.machine_prefixfree' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.SeparatedExitCopy.separated_gate_conjugate' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.SeparatedExitCopy.one_block_hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.SeparatedExitCopy.exact_reversal_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.SeparatedExitCopy.separated_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.SeparatedExitCopy.fourteen_state_witnesses' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.paired_rotor_arbitrary_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.badThreePairs_unreachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.three_pairs_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.uniform_rank_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.saturated_uniform_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.density_rank_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.low_bidirectional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.ordered_middle_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.prune_both_access' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.exact_letter_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.compact_optimal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.saturated_compression_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.compression_alphabet_attains' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.AlphabetReversal.optimal_compression_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.rank_four_budget_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.binary_expansion_has_full_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.AlphabetReversal.binary_compression_has_full_rank' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'ReversalFormal.AlphabetReversal.optimal_rank_two_expansion_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Replaying ReversalFormal.RankTradeoff
+Replaying ReversalFormal.RankMiddleWitness
+Replaying ReversalFormal.SpectrumAlphabetPruning
+Replaying ReversalFormal.ExactLetterRank
+Replaying ReversalFormal.SaturatedAlphabetTradeoff
+Replaying ReversalFormal.MaxCompressionAlphabet
