@@ -1,0 +1,7 @@
+'ReversalFormal.AlphabetReversal.AntipodalBinary.ap_gate_run' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.AntipodalBinary.undo_real_step' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.AntipodalBinary.undoPairs_weight' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.AntipodalBinary.borrow_repay_weight_changes' does not depend on any axioms
+'ReversalFormal.AlphabetReversal.AntipodalBinary.noEntry_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.AntipodalBinary.hit_noEntry' depends on axioms: [propext, Quot.sound]
+'ReversalFormal.AlphabetReversal.AntipodalBinary.reversal_count_of_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

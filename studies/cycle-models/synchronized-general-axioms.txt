@@ -1,0 +1,5 @@
+'ReversalFormal.AlphabetReversal.SyncDFA.divisible_generating_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.symmetric_trace_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.divisible_generating_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.saturationSplit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.executable_count_of_saturation' depends on axioms: [propext, Classical.choice, Quot.sound]

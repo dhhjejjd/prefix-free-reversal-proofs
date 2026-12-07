@@ -1,0 +1,7 @@
+'ReversalFormal.AlphabetReversal.SyncDFA.WeightedShortCycle.cycle_sum_eq_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.WeightedShortCycle.disjoint_cycles_eq_prod_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.WeightedShortCycle.strideLayout_next' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.noEntry_palette_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.actual_noEntry_trace_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.executable_trace_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.SyncDFA.executable_trace_capacity_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
