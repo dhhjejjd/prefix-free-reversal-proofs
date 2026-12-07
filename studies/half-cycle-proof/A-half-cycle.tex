@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\title{A Half-Cycle Gap in Near-Extremal Prefix-Free Reversal}
+\author{}\date{}
+\begin{document}\maketitle
+\begin{abstract}
+In a binary prefix-free automaton with a unique exit and all collisions outside the exit cycle, the number of missing reverse masks above the full-cycle baseline is zero, the cycle length, or at least three halves of that length. For each fixed linear deficit budget we prove that all sufficiently large machines have this structure. A construction with six states outside the cycle attains the half-cycle boundary for every even cycle length at least ten coprime to three.
+\end{abstract}
+\section{Introduction}
+For a minimal complete $n$-state binary DFA recognizing a prefix-free language, let $R$ be the number of states after reversal and minimization. Its deficit is $M=1+2^{n-2}-R$. Jir\'asek et al. constructed binary witnesses near this upper bound \cite{J}. Determining the maximum picks out one value of $R$ for each $n$. The spectrum asks which other values occur. Here we study budgets $M\le Kn$ for a fixed constant $K$. A structural reduction forces a single exit on a long permutation cycle and pushes every collision outside that cycle. A descent on missing masks then excludes an interval of length almost half the cycle. A construction with six states outside the cycle attains the boundary on infinitely many lengths. The final application restricts the candidate diagonals in a linear window.
+\section{The core action}
+Consider an accessible minimal complete binary DFA for a nonempty prefix-free language. Every final state has right language consisting of the empty word alone, so minimality gives one final state. Every transition out of it reaches the state with empty right language. Remove these two states to obtain the core. Assume one letter permutes the core by $p$. Assume the other letter sends exactly one core row $h$ outside the core, to the final state, and every other core row into the core. Write $C$ for the cycle of $h$, $L=|C|\ge4$, and $r$ for the number of remaining rows. Assume two distinct nonexit rows read the same state, and that every pair of such rows lies outside $C$.
+
+The reversed subset construction starts at the singleton final state. After one letter the mask is empty or the singleton $h$. Subsequently the first letter rotates the mask and the second applies the gate $G$: row $h$ becomes zero, and each other row copies the bit indexed by its successor. Composition here is in the order in which the reverse machine reads its letters. Every rotation and its inverse is a word since $p$ has finite order. Distinct reachable masks are distinguishable: reach a state in their symmetric difference by a forward word from the initial state, then read the reversed word. Thus with $R$ minimal reverse states, $M=1+2^{L+r}-R$ counts missing core masks. A missing mask will be called a hole.
+
+\begin{theorem}
+Let $n=L+r+2$ and $M=1+2^{n-2}-R$. Suppose one core letter is a permutation and the other has a unique core exit on a cycle of length $L\ge4$. Suppose a collision occurs and both rows of every collision lie outside this cycle. Then $M=2^r$, $M=2^r+L$, or $M\ge 2^r+L+\lceil L/2\rceil$.
+\end{theorem}
+\noindent\emph{Reduction.} The $2^r$ masks full on $C$ are holes: the seeds miss a cycle bit, every gate clears one, and rotation preserves cycle weight. Write $B=M-2^r$ and assume $0<B<3L/2$.
+
+The following three lemmas complete the proof under the remaining assumption $0<B<3L/2$.
+\begin{lemma}[Complement obstruction] Every designated cycle zero admits a compatible alignment.\end{lemma}
+\begin{proof} With a designated zero aligned at $h$, the only further constraints for a gate predecessor are equalities between outside rows with a common successor. One can try every power of $p^L$ without moving the designated zero. If an outside pattern fails all these tests, so does its bitwise complement. Give each pattern a single cycle zero at $h$. These two masks cannot be obtained from a seed by rotation, since their cycle weight is $L-1>1$. No last gate followed by rotations produces them. Rotating both through exponents $0$ to $L-1$ gives $2L$ holes: the zero determines the exponent in this range, and at that exponent the outside patterns differ. This contradicts the budget. Consequently any designated cycle zero can be aligned compatibly.
+
+\end{proof}
+\begin{lemma}[Minimum-zero hole] All cycle inputs are read, and the $L$ masks with one cycle zero and full outside support are missing.\end{lemma}
+\begin{proof} For a compatible gate fill unread inputs with ones. Each zero of the resulting predecessor has a different reading row that is zero in the target, and none of these rows is the exit. The predecessor therefore has strictly fewer zeros. Every predecessor of a hole is a hole, since appending the actual gate and undoing the alignment would otherwise reach the target.
+
+Choose a hole not full on $C$ with fewest zeros. Its predecessor just constructed must be full on $C$. If two cycle inputs are unread, clearing one or both leaves predecessors of the same hole. Their rotation orbits have at least $L$ and $L/2$ elements respectively: a stabilizing translation of a pair is determined by the image of its first point. Cycle weights separate the orbits. If precisely one cycle input is unread, the exit and the collision imply at most $L+r-2$ distinct inputs are read. Clear the unread cycle input and vary an unread outside input. This gives two single-zero cycle orbits of size at least $L$, disjoint by outside weight. Both cases exceed the budget. Hence all cycle inputs are read.
+
+Every mask with one cycle zero and all outside bits one is now a hole. It cannot be a rotated seed, and its only zero must be the exit after any last-gate alignment. All read inputs must be one, including the entire cycle. This accounts for $L$ more holes. \end{proof}
+\begin{lemma}[Residual descent] Under the remaining budget the residual hole set is empty.\end{lemma}
+\begin{proof}
+Let $H$ be the residual hole set and assume $0<c=|H|<L/2$.
+
+\paragraph{Symmetric offsets force a double-zero orbit.} Identify $C$ with the residues modulo $L$, with origin $h$ and $p$ acting by addition of one. Let $E$ consist of nonexit cycle offsets reading outside inputs. If $e,-e\in E$, the mask with just the two cycle zeros $0,e$ and no outside zeros is missing. It has cycle weight $L-2>1$, and under either possible exit alignment the other zero reads outside. Every cycle input is read and forced to one. Its orbit gives at least $L/2$ members of $H$, a contradiction.
+
+\paragraph{Strict descent inside the residual hole set.} Choose $X\in H$ with fewest zeros. Its cycle projection has period $t\le c$, since $H$ is rotation invariant. There is at least one zero per period, hence at least $L/t>2$ cycle zeros. Select two. Since $E$ contains no opposite pair, one can align one of these zeros at the exit so the other reads a cycle input. The compatible outside alignment established above preserves these offsets. Filling unread bits with ones now gives a missing predecessor with a cycle zero. If it belonged to the single-cycle-zero, outside-full family, it could produce at most two cycle zeros: the exit and at most one further row, since all nonexit cycle rows read distinct inputs. Thus it belongs to $H$ and has fewer zeros than $X$, a contradiction.
+\end{proof}
+
+\input{linear-budget}
+\input{sharpness}
+\section{Arithmetic of the first orbit}
+\begin{theorem}
+For all sufficiently large $n$, every attainable $M\le\lfloor3n/2\rfloor$ is either $2^r$ or $n+2^r-r-2$, where $r$ is the number of core states outside the exit cycle. On the latter branch $r\ge3$.
+\end{theorem}
+\begin{proof}
+Apply the linear-budget theorem with $K=3/2$. Since $r=O(\log n)$, we have $B=M-2^r<2L$ eventually. There is a collision between outside rows. If $r\le2$, there must be exactly two such rows and colouring them differently blocks every phase, even after complementing the colours. Pairing these colourings with every possible single cycle zero gives $2L$ holes beyond the baseline as in Theorem 1. Thus $r\ge3$. For these integers $2^r>3(r+2)/2$: this holds at three and the left side increases by at least eight per step. Consequently $M\le3(L+r+2)/2<2^r+3L/2$, which excludes the third alternative of Theorem 1.
+\end{proof}
+On the branch $M=2^r+L$, substitution of $n=L+r+2$ gives $M=n+2^r-r-2$. For $r=4,5,6,7,8$ the offsets are respectively $10,25,56,119,246$. The next offset is $501$ and the offsets increase strictly for $r\ge1$. These identities explain the numerical cut at $n+500$. Realizability at each offset requires a separate witness and a proof of its arithmetic restrictions. The theorem above does not assume independent rotations of distinct cycles.
+\begin{thebibliography}{1}
+\bibitem{J} J. Jir\'asek, G. Jir\'askov\'a, M. Krausov\'a, P. Mlyn\'ar\v cik and J. \v Sebej. Prefix-free languages: Left and right quotient and reversal. Theoretical Computer Science 610 (2016), 78--90. doi:10.1016/j.tcs.2015.08.031.
+\end{thebibliography}
+\end{document}
+
+
+
+

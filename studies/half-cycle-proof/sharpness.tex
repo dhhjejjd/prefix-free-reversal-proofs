@@ -1,0 +1,26 @@
+\section{Attainment at the half-cycle boundary}
+\begin{theorem}
+For every even $L\ge10$ with $3\nmid L$ there exists a minimal complete binary prefix-free DFA with $n=L+8$ and $M=64+L+L/2$.
+\end{theorem}
+\begin{proof}
+Write $m=L/2$. The permutation letter cycles $R_0,\ldots,R_{L-1}$, cycles $U_0,U_1,U_2$, swaps $Z_0,Z_1$, and fixes $V$. The initial state is $Z_0$. For the other letter use the following source-to-destination table and fix all unlisted core rows.
+\[
+\begin{array}{c|ccccccccccc}
+q&R_0&R_1&R_2&R_4&R_m&U_0&U_1&U_2&Z_0&Z_1&V\\ \hline
+b(q)&F&U_0&U_1&U_2&V&R_1&R_1&R_2&R_0&R_4&R_m
+\end{array}
+\]
+Both letters send $F$ to the absorbing dead state. All listed cycle rows are distinct. Both initial-cycle states are accessible, as is $R_0$ by $b$, hence the entire long cycle by rotation. The table then reaches the three-cycle, the register $V$, the final state and the dead state. No accepted word has an accepted proper extension.
+
+Ignore the two $Z$ bits temporarily. Projection commutes with both ordinary gates since no row reads either bit. We show that every projected mask having a long zero is reachable from the reverse seeds. Let the weight be its total number of ones. Long singletons are rotations of the seed. Applying the gate to the singleton $R_2$ gives a short singleton, and applying it to the singleton $R_m$ gives the register singleton. The empty mask is a seed.
+
+To invert a gate, align any designated long zero at the exit. Since $3\nmid L$, while holding this alignment we can rotate two equal target short bits to rows $U_0,U_1$. Write $a$ for their value and $b'$ for the third. In coordinates with anchor $h$, put $0,a,b',0$ into predecessor long positions $h,h+1,h+2,h+4$. The three predecessor short bits copy the target long bits at offsets $1,2,4$ in the aligned coordinates. Exchange the register and the antipodal bit and preserve all remaining long bits. These assignments solve every row equation, leave a long zero and change weight by $-a$. All alignments used here are actual powers of the permutation and may be undone afterwards.
+
+At weight at least two, two occupied short sites allow immediate descent by choosing $a=1$. With at most one occupied short site, a cyclic long factor $011$ allows its leading zero to be the anchor: the two following ones enter the short cycle and the next step descends. With exactly one occupied short site and a nonempty long support lacking $011$, long ones are isolated. There is a factor $0001$ or $0101$: otherwise every gap between successive ones has precisely two zeros, contrary to $3\nmid L$. Anchor at its first zero. The predecessor has $011$ at offsets $1,2,3$, since $a=0,b'=1$ and offset $3$ is untouched. This argument permits either register value.
+
+With no short ones and a nonempty long support, anchor immediately before a long one. At least one short site becomes occupied. With two such sites, or one and a nonempty long support, the preceding cases apply. The only outstanding configuration of weight at least two has empty long support, one short one and an occupied register. One inverse step puts ones at $h+2,h+m$ only. Invert again at $h+m-1$: the mark at $h+m$ enters the short cycle while that at $h+2$ is untouched. Indeed its offset from this anchor is $m+3$, distinct modulo $2m$ from $0,1,2,4,m$ for $m\ge5$. The one-short-site case now applies. Thus a finite path always reaches lower weight. Induction proves projection reachability.
+
+Restore the two readouts. Their target bits prescribe the formerly free predecessor entries at offsets $0,4$. The short cycle and register likewise read long entries only. If any outside target bit is zero, every compatible assignment has a long predecessor zero there. If all outside bits are one, put $E=\{1,2,4,m\}$. Any pair of target long zeros that is not antipodal can be oriented with its difference outside $E$, since $E\cap(-E)=\{m\}$. Anchoring at the first then forces a long predecessor zero at the input read by the second. In either case projected reachability supplies an actual word for the predecessor, and its two unspecified readout bits do not affect the gate. A long zero is required throughout. No independence of the two-cycle phase is used.
+
+The remaining masks have full long support, or have all outside bits one and either one long zero or exactly an antipodal pair. Full support is unreachable. For the other two families any last gate must align the exit with a long zero. The other zero, if present, reads the register, so all long inputs are forced to one: every long input is read in the displayed table. Rotated seeds have too few ones. This proves exact exclusion, of sizes $64,L,L/2$. Every core singleton is consequently reachable as a reverse mask; its defining word distinguishes its state from all other core states and the dead state. The final state alone accepts the empty word. This proves source minimality and completes the count.
+\end{proof}
