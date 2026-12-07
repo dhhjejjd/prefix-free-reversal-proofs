@@ -50,7 +50,7 @@
 'ReversalFormal.Restriction.both_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.PrefixNormalForm.residual_add_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.PrefixNormalForm.two_bad_letters_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.PrefixNormalForm.unique_perm_of_small_deficit' depends on axioms: [propext,
+'ReversalFormal.PrefixNormalForm.unique_perm_of_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.coreMissing_pow_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.cycle_period_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.simultaneous_cycle_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -61,28 +61,28 @@
 'ReversalFormal.ExitObstructions.hit_two_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.large_seed_forbids_triples' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.two_exits_exceed_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.single_exit_of_small_deficit' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.single_exit_of_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.no_merge_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.merger_of_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.full_cycle_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.exit_cycle_length_and_budget' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.exit_cycle_length_and_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.top_band_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.no_cross_merge_of_small_deficit' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.no_cross_merge_of_small_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.internal_cut_size_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.internal_cut_deficit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.circular_deficit_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.all_mergers_outside_from_circular_count' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.all_mergers_outside_from_circular_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.valid_translate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.valid_union_separated' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.count_from_two_translation_orbits' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.count_from_two_translation_orbits' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.shortest_zmod_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.arc_next' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.ShortestCircular.visited_valid' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.mixed_shortest_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.two_mixed_orbit_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.two_mixed_top_range' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ShortestCircular.mixed_not_balanced_top_range' depends on axioms: [propext,
-'ReversalFormal.ShortestCircular.mixed_top_only_two_exceptions' depends on axioms: [propext,
+'ReversalFormal.ShortestCircular.mixed_not_balanced_top_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ShortestCircular.mixed_top_only_two_exceptions' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.no_exceptions_two_mixed' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.twistedTrace_five' depends on axioms: [propext]
 'ReversalFormal.ShortestCircular.twistedTrace_nine' depends on axioms: [propext]
@@ -95,7 +95,7 @@
 'ReversalFormal.ShortestCircular.unit_gap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.two_three_gap_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.normalized_rare_count' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ShortestCircular.rare_repeated_step_invertible' depends on axioms: [propext,
+'ReversalFormal.ShortestCircular.rare_repeated_step_invertible' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.rare_generated_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.generated_mixed_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.coset_cuts_card' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -108,7 +108,7 @@
 'ReversalFormal.ShortestCircular.generated_weaker' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.nonGenerating_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.circular_weaker_all' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.all_mergers_outside_if_outside_nonempty' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.all_mergers_outside_if_outside_nonempty' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.even_unit_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.pure_additional_family' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ShortestCircular.pure_two_outliers' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -128,7 +128,7 @@
 'ReversalFormal.ExitObstructions.three_short_unique_merger' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.missing_short_long_product' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.nonconstant_short_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.full_long_missing_short_constant' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.full_long_missing_short_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.long_shift_count_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.long_shift_repeated_weight' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.ordinaryGate_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -138,8 +138,8 @@
 'ReversalFormal.ExitObstructions.gate_fiber_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.three_only_collision' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.unique_collision_unread_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.aligned_missing_predecessors' depends on axioms: [propext,
-'ReversalFormal.ExitObstructions.all_long_read_short_read_missing' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.aligned_missing_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.all_long_read_short_read_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.all_long_read_no_short_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.three_not_all_long_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.one_flip_free' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -151,23 +151,23 @@
 'ReversalFormal.ExitObstructions.long_two_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.long_three_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.set_true_longWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.no_short_unread_of_compatible_missing' depends on axioms: [propext,
-'ReversalFormal.ExitObstructions.three_consecutive_predecessors' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.no_short_unread_of_compatible_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.three_consecutive_predecessors' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.three_outside_deficit_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.top_band_eight_or_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.reversal_eight_or_sixteen' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.coreWrite_read' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.rotated_gate_of_heavy_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.all_long_read_global_hole_missing' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.all_long_read_global_hole_missing' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.blocked_mask_single_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.missing_long_full_orbit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.extra_deficit_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.deficit_exact_power_of_two' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.every_long_hole_hit_of_exact' depends on axioms: [propext,
-'ReversalFormal.ExitObstructions.every_coloring_has_merge_phase' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.every_long_hole_hit_of_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.every_coloring_has_merge_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.merge_same_short_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.even_phase_toggle' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.exact_deficit_odd_prime_power' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.exact_deficit_odd_prime_power' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.upper_band_odd_prime_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.base_retained_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.retained_coreGate_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -177,9 +177,9 @@
 'ReversalFormal.GeneralGates.odd_phase_pair' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.standard_mixed_long_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.standard_pure_pair_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.reach_complete_from_remaining_pure' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.reach_complete_from_remaining_pure' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.standard_goodLong_card' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.standard_reverse_count_of_complete' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.standard_reverse_count_of_complete' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.arithmetic_witness_parameters' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.fourUndo_back' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.four_pure_short_chain_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -223,23 +223,23 @@
 'ReversalFormal.ExitObstructions.phase_compatible_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.actual_phase_color_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.bad_phase_deficit_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.disjoint_three_mergers_exceed_band' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.disjoint_three_mergers_exceed_band' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.ExitObstructions.prime_phase_pin' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.ExitObstructions.disjoint_prime_merger_budget' depends on axioms: [propext,
-'ReversalFormal.ExitObstructions.disjoint_prime_mergers_excluded_top' depends on axioms: [propext,
-'ReversalFormal.ExitObstructions.no_merge_local_not_reachable' depends on axioms: [propext,
+'ReversalFormal.ExitObstructions.disjoint_prime_merger_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.disjoint_prime_mergers_excluded_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.ExitObstructions.no_merge_local_not_reachable' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.general_last_gate' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.reachable_has_local_phase' depends on axioms: [propext, Quot.sound]
-'ReversalFormal.GeneralGates.EvenMixed.alternating_phase_reached' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.EvenMixed.alternating_phase_reached' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.EvenMixed.blockedTarget_has_local_phase' depends on axioms: [propext, Quot.sound]
-'ReversalFormal.GeneralGates.EvenMixed.blocked_phase_certificate' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.EvenMixed.blockedTarget_unreachable' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.EvenMixed.predecessor_seven_actual' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.EvenMixed.predecessor_nineteen_actual' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.EvenMixed.every_predecessor_fails_local' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.every_phase_reachable_if_no_chain_or_one_phase' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.EvenMixed.blocked_phase_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.blockedTarget_unreachable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.predecessor_seven_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.predecessor_nineteen_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.every_predecessor_fails_local' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.every_phase_reachable_if_no_chain_or_one_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.alternating_rows_count' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.mixed_identity_two_step_obstruction' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.mixed_identity_two_step_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.mixed_odd_index_family' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.canonicalPhase_gate' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.canonicalPhase_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -253,15 +253,15 @@
 'ReversalFormal.GeneralGates.alternating_example_passes' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.ordinary_potential_flux' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.canonical_gate_conserves' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.inverse_potential_nonincrease_iff' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.inverse_potential_nonincrease_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.inverse_potential_strict_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.short_single_canonical_incomplete' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.EvenMixed.threeLong_not_canonical' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.zeroTies_iff_inverse_orbit_closed' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.TwoPhaseDimers.hit_but_no_monotone_inverse' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.TwoPhaseDimers.every_word_overshoots' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.TwoPhaseDimers.some_word_peaks_at_five' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.TwoPhaseDimers.exact_minimum_peak_five' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.short_single_canonical_incomplete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.EvenMixed.threeLong_not_canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.zeroTies_iff_inverse_orbit_closed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.hit_but_no_monotone_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.every_word_overshoots' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.some_word_peaks_at_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.TwoPhaseDimers.exact_minimum_peak_five' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.swapInverse_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.five_step_dimer_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.dimer_window_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -273,12 +273,12 @@
 'ReversalFormal.GeneralGates.create_aligned_long_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.nonempty_long_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.empty_long_eleven_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.full_chain_singleton_window_descent' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.full_chain_frozen_plateau_descent' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.full_chain_singleton_window_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.full_chain_frozen_plateau_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.zero_long_shuttle' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.receiver_before_short_one' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.drain_isolated_short_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.two_phase_buffered_descent_major_cases' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.two_phase_buffered_descent_major_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.two_phase_local_capped' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.two_phase_local_prefix_word' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.two_phase_reachable_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -291,8 +291,8 @@
 'ReversalFormal.GeneralGates.unsafe_splice_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.missing_one_capture_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.alter_splice_then_capture' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.eleven_descent_or_uniform_barrier' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.uniform_alternating_window_descent' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.eleven_descent_or_uniform_barrier' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.uniform_alternating_window_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.length_two_eleven_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.length_two_local_prefix_word' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.length_two_reachable_iff_local' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -300,49 +300,49 @@
 'ReversalFormal.GeneralGates.length_two_reversal_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.length_two_standard_2_8_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.length_two_standard_2_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.identity_two_phase_reversal_card_all_lengths' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.identity_two_phase_standard_all_lengths' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.identity_two_phase_reversal_card_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.identity_two_phase_standard_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.twistedInverse_actual' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.longPull_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.twisted_hole_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_aligned_boundary_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_plateau_step' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.parity_nonempty_long_many_holes_descent' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.ParitySwapBarrier.respects_parity' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.parity_nonempty_long_many_holes_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.respects_parity' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.ParitySwapBarrier.word_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.ParitySwapBarrier.all_words_overshoot' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.ParitySwapBarrier.exact_peak_thirteen' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.residual_long_boundary_is_adjacent_pair' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.ParitySwapBarrier.all_words_overshoot' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.ParitySwapBarrier.exact_peak_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.residual_long_boundary_is_adjacent_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.twisted_adjacent_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.parity_nonexceptional_nonempty_long_descent' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.parity_exceptional_borrow_descent' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.parity_nonempty_long_unit_rise_descent' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.parity_nonexceptional_nonempty_long_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_exceptional_borrow_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_nonempty_long_unit_rise_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_local_capped_using_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.parity_reachable_iff_local_using_empty' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.parity_reversal_card_using_empty' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.parity_empty_long_eleven_unit_rise_descent' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.emptyLongParitySolver_of_no_eleven' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.parity_reachable_iff_local_using_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_reversal_card_using_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.parity_empty_long_eleven_unit_rise_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.emptyLongParitySolver_of_no_eleven' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.uniform_sublevel_of_buffered_descent' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.sublevel_unreachable_iff_separator' does not depend on any axioms
 'ReversalFormal.GeneralGates.corePeak_le_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.actualWordPeakLE_iff_core' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_dimer_peak_three' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.nonidentity_core_word_peak_thirteen' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.nonidentity_core_word_peak_thirteen' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_no_eleven_solver' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_peak_bound_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_core_peak_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.parity_reachable_iff_local_all_lengths' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.parity_reachable_iff_local_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_model_end_to_end' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.nonidentity_example_reversal_card' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.nonidentity_example_reversal_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.parity_actual_word_peak_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.crossing_no_local_predecessor' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.crossing_missing_local_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.reverse_card_add_missing_local' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.crossing_reversal_count_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.infinite_crossed_two_phase_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.crossed_6_8_1_is_not_parity_preserving_count' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.crossed_6_8_1_is_not_parity_preserving_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.pivot_parity_two_step_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.odd_pivot_image_unanchored_history' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.odd_pivot_image_unanchored_history' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.localPredecessors_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.mixed_exact_depth_test' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.reverse_short_word' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -353,7 +353,7 @@
 'ReversalFormal.inverse_word_fiber' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.twist_same_long' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.odd_pivot_aligned_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.odd_pivot_triples_double_descent' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.odd_pivot_triples_double_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.odd_pivot_borrow' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.odd_pivot_nonempty_descent' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.odd_pivot_peak_all_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -362,25 +362,25 @@
 'ReversalFormal.GeneralGates.oddCrossWitness_not_preserving' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.oddCrossWitness_card' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.seamMask_diagnostics' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.unit_pivot_two_phase_global_dichotomy' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.unit_pivot_two_phase_count_dichotomy' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.generating_pivot_global_dichotomy' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.generating_pivot_count_dichotomy' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.unit_pivot_two_phase_global_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.unit_pivot_two_phase_count_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_global_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.generating_pivot_count_dichotomy' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.generating_pivot_uniform_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.generatingCrossWitness_card' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.even_pivot_image_missing_linear_in_short' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.even_image_quantitative_reversal_upper' depends on axioms: [propext,
-'ReversalFormal.GeneralGates.even_pivot_image_example_10_12_1' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.even_pivot_image_missing_linear_in_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.even_image_quantitative_reversal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.GeneralGates.even_pivot_image_example_10_12_1' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.reached_has_every_coset_hole' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.fixed_coset_reversal_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.threeNonGen_odd_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.threeNonGen_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.generating_pivot_exact_peak_transport' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.generating_pivot_exact_peak_transport' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.jointPhase_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.fixed_coset_phase_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.threeNonGen_joint_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.pivotInverse_actual_explicit' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.GeneralGates.pivotInverse_keeps_all_block_holes' depends on axioms: [propext,
+'ReversalFormal.GeneralGates.pivotInverse_keeps_all_block_holes' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.pivot_gcd_reduction_parameters' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.GeneralGates.pivotCosetCoordinates_step' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.GeneralGates.reducedPivot_odd_image' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -426,7 +426,7 @@
 'ReversalFormal.AlphabetReversal.low_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.two_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.spectrum_up' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.AlphabetReversal.unrestricted_reversal_spectrum' depends on axioms: [propext,
+'ReversalFormal.AlphabetReversal.unrestricted_reversal_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.reversed_rank_four' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.rank_four_full_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.saturated_rank_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -436,7 +436,7 @@
 'ReversalFormal.AlphabetReversal.pairedMachine_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.cut_word_count' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.pairedMachine_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.AlphabetReversal.pairedMachine_binary_spectrum' depends on axioms: [propext,
+'ReversalFormal.AlphabetReversal.pairedMachine_binary_spectrum' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.SeparatedExitCopy.machine_prefixfree' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.SeparatedExitCopy.separated_gate_conjugate' depends on axioms: [propext, Quot.sound]
 'ReversalFormal.SeparatedExitCopy.one_block_hit_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -455,9 +455,9 @@
 'ReversalFormal.AlphabetReversal.exact_letter_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.compact_optimal_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.saturated_compression_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.AlphabetReversal.compression_alphabet_attains' depends on axioms: [propext,
+'ReversalFormal.AlphabetReversal.compression_alphabet_attains' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.optimal_compression_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
 'ReversalFormal.AlphabetReversal.rank_four_budget_tradeoff' depends on axioms: [propext, Classical.choice, Quot.sound]
-'ReversalFormal.AlphabetReversal.binary_expansion_has_full_rank' depends on axioms: [propext,
-'ReversalFormal.AlphabetReversal.binary_compression_has_full_rank' depends on axioms: [propext,
-'ReversalFormal.AlphabetReversal.optimal_rank_two_expansion_budget' depends on axioms: [propext,
+'ReversalFormal.AlphabetReversal.binary_expansion_has_full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.binary_compression_has_full_rank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ReversalFormal.AlphabetReversal.optimal_rank_two_expansion_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
