@@ -154,9 +154,9 @@ The same deterministic selection and actual-overlap enumeration
 give synthesis in D^(4001/10000) poly(log(D+2)) time before
 outputting the potentially much larger reverse DFA.
 
-The proof is mathematical. The independent executable regression
-constructs the raw binary DFA and checks the counts on small finite
-selector sets; it is not used in the proof. The accompanying Lean table verifies prefix-freeness and access to
-every displayed source state. The source and reverse counts,
-suffix-freeness, and the resulting coefficient-19.2 interval are not
-yet end-to-end Lean theorems.
+The independent executable regression constructs the raw binary DFA
+and checks the counts on small finite selector sets; it is not used
+in the proof. The entire coefficient-19.2 state-count theorem is now
+verified in Lean (see `GUARDED-BINARY-INTERVAL-LEAN.md`). The
+deterministic synthesis-time analysis remains a separate mathematical
+result.
