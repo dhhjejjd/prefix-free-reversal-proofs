@@ -176,10 +176,12 @@ of the larger reverse DFA.
 ## Verification boundary
 
 The count tables and interval application above are mathematical proofs.
-The accompanying Lean modules prove the exact residual decomposition,
-the disjoint-channel parsing lemma, and the new gap alignment arithmetic.
+The Lean modules prove the exact residual decomposition, disjoint-channel
+parsing, gap alignment, and the explicit forward minimum L+7w+10.
+In particular the forward theorem covers overlaps between partial-code
+quotients of different parsing depths.
 The complete coefficient-34 result remains separately verified in Lean;
-the new coefficient-24 machine counts and interval are not yet
+the new coefficient-24 reverse count and interval are not yet
 end-to-end Lean theorems. The Python reference constructs an actual
 encoded automaton, minimizes it and does independent small reverse
 subset checks. Those tests neither discover nor replace the general
