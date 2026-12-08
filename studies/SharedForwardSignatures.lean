@@ -193,7 +193,7 @@ theorem state_count : Fintype.card (State L W) = L+2*(W+1)+5 := by
   simp
   omega
 
-private theorem selector_run (idx : Fin (L+1) → Option (Fin (W+1)))
+theorem selector_run (idx : Fin (L+1) → Option (Fin (W+1)))
     (i : Fin (L+1)) (k : ℕ) (h : i.val+k ≤ L) :
     run (table idx) (.selector i) (List.replicate k (false,true)) =
       .selector ⟨i.val+k,by omega⟩ := by
